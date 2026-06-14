@@ -184,7 +184,7 @@ print(me.future_goal())
 
 ## 🎵 Currently Vibing To
 
-[![Spotify](https://spotify-github-profile.vercel.app/api/view?uid=YOUR-ID&cover_image=true&theme=novatorem)](https://spotify-github-profile.vercel.app/api/view?uid=YOUR-ID&redirect=true)
+[![Spotify]([https://spotify-github-profile.vercel.app/api/view?uid=YOUR-ID&cover_image=true&theme=novatorem)](https://spotify-github-profile.vercel.app/api/view?uid=YOUR-ID&redirect=true](https://open.spotify.com/user/31533mpnmunnd4eh5w4kjs7svrmy?si=e10db0e27b4d43b1))
 
 # 🌐 Connect With Me
 
