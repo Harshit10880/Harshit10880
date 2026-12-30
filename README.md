@@ -244,6 +244,7 @@ Government Polytechnic, Jamnagar
 
 ## Let's Connect
 
+
 I'm interested in collaborating on AI development, Generative AI applications, AI automation, intelligent agents, backend systems, and full-stack development.
 
 - **Email:** harshit.cha10@gmail.com
