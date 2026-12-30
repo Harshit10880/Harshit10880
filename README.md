@@ -1,265 +1,264 @@
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hi, I'm Harshit Chavda
 
-<h3 align="center">🚀 Python Developer | Backend Learner | Open Source Enthusiast | Future AI Engineer</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;Python+Developer;Backend+Development+Learner;Building+Cool+Projects;Future+AI+Engineer;Open+Source+Contributor" />
-</p>
+# Hi, I'm Harshit Chavda
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Harshit10880&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/Harshit10880?style=for-the-badge&logo=github" />
-  <img src="https://img.shields.io/github/stars/Harshit10880?style=for-the-badge&logo=github" />
-</p>
+### AI & Generative AI Developer | AI Agents & Automation | Full Stack Developer
 
----
+**Developing Intelligent Systems. Automating Workflows. Building AI-Powered Applications.**
 
-# 👨‍💻 About Me
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Artificial+Intelligence+%26+Machine+Learning;Generative+AI+%26+LLM+Applications;AI+Agents+%26+Workflow+Automation;Retrieval+Augmented+Generation;Full+Stack+%26+Backend+Development)](https://git.io/typing-svg)
 
-🎓 Diploma Computer Engineering Student
-💻 Passionate about Python, Backend Development, AI & Web Technologies
-🚀 Building projects to improve real-world development skills
-🌱 Currently learning Full Stack Development & AI
-⚡ Love creating automation tools and useful applications
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshit-chavda-535852326)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshit.cha10@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Harshit10880)
+
+![Profile Views](https://komarev.com/ghpvc/?username=Harshit10880&style=flat-square&color=blue)
+
+</div>
 
 ---
 
-# 🏅 Coding Profiles
+## About Me
 
-<p align="left">
+I'm a Computer Engineering student passionate about developing and implementing Artificial Intelligence, Generative AI, intelligent automation, and full-stack applications.
 
-<a href="https://leetcode.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
+My primary focus is transforming AI capabilities into practical solutions through LLM integration, AI agents, Retrieval-Augmented Generation (RAG), automated workflows, and AI-powered software development.
 
-<a href="https://www.hackerrank.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white"/>
-</a>
+I have foundational to intermediate knowledge of Machine Learning and Deep Learning, with hands-on experience in data preprocessing, model training, performance evaluation, hyperparameter tuning, and model deployment.
 
-<a href="https://www.codechef.com/users/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/CodeChef-brown?style=for-the-badge"/>
-</a>
+Alongside AI development, I work with Python-based backend systems, REST APIs, full-stack web technologies, and multiple database architectures.
 
-</p>
-
-# 🚀 Featured Projects
-
-## 🧠 AI Car Recommender
-
-🔹 AI-powered recommendation system for selecting cars based on user preferences.
-
-🔗 https://github.com/HarshitChavda/ai-car-recommender
+I actively explore AI tools and AI-assisted development to improve productivity, automate repetitive tasks, and build efficient digital solutions.
 
 ---
 
-## 📂 Python File Organizer
+## Core Areas of Focus
 
-🔹 Automatically organizes files into folders using Python automation.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-🔗 https://github.com/HarshitChavda/python-file-organizer
+### Generative AI & LLMs
 
----
+- Large Language Model fundamentals
+- Transformer architecture
+- Tokenization and embeddings
+- Prompt engineering
+- Retrieval-Augmented Generation (RAG)
+- LLM-as-a-Judge
+- Multi-LLM integration
+- Model Context Protocol (MCP)
 
-## 📸 Nature Gallery Website
+</td>
+<td width="50%" valign="top">
 
-🔹 Responsive Bootstrap-based photography gallery website.
+### AI Agents & Automation
 
-🔗 https://github.com/HarshitChavda/nature-gallery
+- AI agent development
+- Agentic AI workflows
+- AI tool integration
+- Intelligent task automation
+- Workflow orchestration
+- AI-assisted development
+- API-based automation
+- n8n and Selenium
 
----
+</td>
+</tr>
 
-# 🛠 Tech Stack
+<tr>
+<td width="50%" valign="top">
 
-## 👨‍💻 Languages
+### Machine Learning & Deep Learning
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,javascript,c,html,css" />
-</p>
+- Data preprocessing
+- Feature engineering and selection
+- Supervised learning
+- Model training and evaluation
+- Hyperparameter tuning
+- Classification and regression
+- Artificial Neural Networks
+- Convolutional Neural Networks
 
-## ⚡ Frameworks & Libraries
+</td>
+<td width="50%" valign="top">
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,tailwind,bootstrap" />
-</p>
+### Full Stack & Backend Development
 
-## 🗄 Database & Tools
+- Python backend development
+- Full-stack web applications
+- REST API development and integration
+- Database integration
+- SQL and NoSQL databases
+- Object-oriented programming
+- Software testing
+- Cloud computing fundamentals
 
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,git,github,vscode" />
-</p>
-
----
-
-# 📈 GitHub Stats
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Harshit10880&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshit10880&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak Stats
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=Harshit10880&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-# 📊 Contribution Graph (Green Squares)
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshit10880&bg_color=0d1117&color=00ff00&line=00ff00&point=ffffff&area=true&hide_border=true" />
-</p>
-
----
-
-# 🟩 GitHub Contribution Snake Animation
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
-</p>
+</td>
+</tr>
+</table>
 
 ---
 
-# 🏆 GitHub Trophies
+## Technical Skills & Technologies
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Harshit10880&theme=algolia&row=1&column=7&no-frame=true" />
-</p>
+### Programming Languages
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-# 🧠 Currently Learning
+### Artificial Intelligence & Generative AI
 
-```python
-class Harshit:
+![Generative AI](https://img.shields.io/badge/Generative_AI-7C3AED?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/Large_Language_Models-2563EB?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-0891B2?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-059669?style=for-the-badge)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-111827?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-9333EA?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge)
 
-    def skills(self):
-        return [
-            "Python",
-            "Backend Development",
-            "React",
-            "Data Structures",
-            "AI & Machine Learning"
-        ]
+### Machine Learning & Deep Learning
 
-    def future_goal(self):
-        return "Become AI + Full Stack Engineer 🚀"
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge)
+![Neural Networks](https://img.shields.io/badge/Neural_Networks-7C3AED?style=for-the-badge)
+![CNN](https://img.shields.io/badge/CNN-0F766E?style=for-the-badge)
 
-me = Harshit()
+### Data Analysis & Visualization
 
-print(me.future_goal())
-```
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis-334155?style=for-the-badge)
 
----
+### Web & Backend Development
 
-## ✍️ Random Dev Quote
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python_Backend-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+### Databases & Backend Services
 
-# 📌 Current Focus
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-```txt
-📚 Learning DSA
-⚙️ Building Backend Projects
-🚀 Improving Problem Solving
-🌐 Exploring Open Source
-🤖 Learning AI Development
-```
+### Automation & Development Tools
 
----
-
-# 📜 Certifications
-
-🏅 Python Certification
-🏅 Bootstrap Certification
-🏅 Web Development Courses
-
----
-
-## 🎵 Currently Vibing To
-
-[![Spotify]([https://spotify-github-profile.vercel.app/api/view?uid=YOUR-ID&cover_image=true&theme=novatorem)](https://spotify-github-profile.vercel.app/api/view?uid=YOUR-ID&redirect=true](https://open.spotify.com/user/31533mpnmunnd4eh5w4kjs7svrmy?si=e10db0e27b4d43b1))
-
-# 🌐 Connect With Me
-
-<p align="left">
-
-<a href="https://linkedin.com/in/YOUR-LINK" target="_blank">
-<img src="https://skillicons.dev/icons?i=linkedin" height="45" />
-</a>
-
-<a href="https://github.com/Harshit10880" target="_blank">
-<img src="https://skillicons.dev/icons?i=github" height="45" />
-</a>
-
-</p>
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![AI Assisted Development](https://img.shields.io/badge/AI_Assisted_Development-6366F1?style=for-the-badge)
 
 ---
 
-# 💡 Developer Quote
+## AI & Machine Learning Knowledge
 
-```txt
-"Consistency is more powerful than motivation."
-```
-
----
-
-# 🎯 2026 Goals
-
-✅ Master Backend Development
-✅ Learn AI & Machine Learning
-✅ Contribute to Open Source
-✅ Build Full Stack Projects
-✅ Get Internship Opportunity
+| Domain | Technical Knowledge |
+|---|---|
+| Generative AI | LLM integration, transformers, tokenization, embeddings and prompt engineering |
+| RAG Systems | Information retrieval, contextual grounding and LLM-powered responses |
+| AI Agents | Agentic workflows, tool integration, task execution and MCP |
+| Machine Learning | Classification, regression, tree-based models and XGBoost |
+| Model Development | Data preparation, feature engineering, training and evaluation |
+| Model Optimization | Hyperparameter tuning, accuracy analysis and performance improvement |
+| Deep Learning | Neural networks, CNNs, forward and backward propagation |
+| AI Automation | Intelligent workflows, API integration and repetitive task automation |
+| Data Engineering Fundamentals | Data preprocessing, database management and exploratory data analysis |
 
 ---
 
-.github/workflows/snake.yml
+## Computer Science Fundamentals
 
-name: Generate Snake
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-
-  workflow_dispatch:
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-
-    steps:
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: Harshit10880
-          outputs: |
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - uses: crazy-max/ghaction-github-pages@v3
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-![snake gif](https://github.com/Harshit10880/Harshit10880/blob/output/github-contribution-grid-snake-dark.svg)
-
-# 🎵 Fun Fact
-
-☕ I can spend hours debugging one tiny semicolon issue 😅
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+- Computer Networks
+- Software Testing
+- Cloud Computing Fundamentals
 
 ---
 
-<p align="center">
+## Current Focus
 
-### 🚀 Thanks for visiting my profile!
+- Developing AI-powered applications and intelligent systems.
+- Building AI agents capable of executing practical tasks.
+- Implementing Retrieval-Augmented Generation architectures.
+- Exploring LLM reasoning, evaluation and integration techniques.
+- Automating business processes using AI tools and workflows.
+- Improving Machine Learning and Deep Learning implementation skills.
+- Developing full-stack applications with integrated AI capabilities.
+- Exploring emerging AI technologies and developer tools.
 
-⭐ From [Harshit Chavda](https://github.com/Harshit10880)
+---
 
-</p>
+## Education
+
+**Diploma in Computer Engineering**
+
+Government Polytechnic, Jamnagar
+
+2024 – 2027 | CGPA: 9.75
+
+---
+
+## GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Harshit10880&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshit10880&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Harshit10880&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
+### Contribution Activity
+
+<div align="center">
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Harshit10880&theme=tokyo-night&hide_border=true)](https://github.com/Harshit10880)
+
+</div>
+
+---
+
+## Let's Connect
+
+I'm interested in collaborating on AI development, Generative AI applications, AI automation, intelligent agents, backend systems, and full-stack development.
+
+- **Email:** harshit.cha10@gmail.com
+- **LinkedIn:** [Harshit Chavda](https://www.linkedin.com/in/harshit-chavda-535852326)
+- **GitHub:** [Harshit10880](https://github.com/Harshit10880)
+- **Location:** Gujarat, India
+
+---
+
+<div align="center">
+
+### Turning AI Capabilities into Practical Solutions.
+
+**Learn. Develop. Implement. Automate. Innovate.**
+
+Thank you for visiting my profile.
+
+</div>
